@@ -1,0 +1,54 @@
+WHAT AUTOTRACKER IS MADE OF, AND WHOSE IT IS
+============================================
+
+AutoTracker itself
+------------------
+Copyright (c) 2026 creativemisfitsnvm. All rights reserved, except for the two files named below.
+You may download, install and run AutoTracker. It comes as it is, without any warranty. You may change the Qt, PySide6 and
+shiboken6 files in it for your own use, and take AutoTracker apart as far as that is needed to do so.
+
+  05 SCRIPT\tools\build_blend.py and 05 SCRIPT\tools\autotracker_tools.py work inside Blender and use its programming
+  interface. Blender asks that such scripts are free software, so these two are under the GNU General Public License,
+  version 3 or later (licences\GPL-3.0.txt in the Python folder).
+
+AutoTracker began as our own extension of polyfjord's AutoTracker v1.4 batch script (https://youtube.com/polyfjord), which showed
+how to put FFmpeg, COLMAP and GLOMAP in a row. The app is written anew and holds none of that script. Thank you, polyfjord!
+
+
+Fetched from their makers during the installation
+-------------------------------------------------
+We don't hand these out. AutoTracker-Setup.exe gets them from their makers' own release pages and doesn't change them.
+
+COLMAP 3.12.3 and 4.2.1     https://github.com/colmap/colmap      New BSD License
+GLOMAP 1.1.0                https://github.com/colmap/glomap      New BSD License
+  They come with the libraries they need, each under its own licence: Qt, Ceres Solver, SuiteSparse, Boost, OpenEXR,
+  OpenImageIO, FreeImage, FLANN, SQLite, OpenSSL and others. https://colmap.github.io/license.html
+  COLMAP's programs also hold SiftGPU (Copyright (c) 2007 University of North Carolina at Chapel Hill), which is free for
+  educational, research and non-profit purposes only. The installed app never uses it: points are found and matched on the
+  processor, and found with VLFeat (BSD licence).
+
+FFmpeg 9.0.2                https://github.com/GyanD/codexffmpeg  GNU General Public License, version 3
+  Source code: https://ffmpeg.org and https://www.gyan.dev/ffmpeg/builds. AutoTracker runs it as a separate program.
+
+
+Part of our own download
+------------------------
+Python 3.13                 https://www.python.org                Python Software Foundation License
+  Licence, also of the libraries in it (OpenSSL, SQLite, libffi, bzip2 and others): LICENSE.txt in the Python folder.
+
+NumPy 2.5.5                 https://numpy.org                     BSD 3-Clause License, with parts under other free licences
+  Licences: Lib\site-packages\numpy-2.5.5.dist-info\licenses in the Python folder.
+
+PySide6 6.12.1, shiboken6 6.12.1 and Qt 6.12.1      https://pyside.org  https://www.qt.io
+  Copyright (c) The Qt Company Ltd. and other contributors. Used under the GNU Lesser General Public License, version 3:
+  licences\LGPL-3.0.txt and licences\GPL-3.0.txt in the Python folder. The files are unchanged. They are separate files in
+  Lib\site-packages\PySide6 and shiboken6, which you can replace with your own version.
+  Source code: https://download.qt.io/official_releases/QtForPython and https://download.qt.io/official_releases/qt
+  Other people's work in Qt: https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+Microsoft Visual C++ runtime (msvcp140*.dll, vcruntime140*.dll, vcomp140.dll and others)
+  Copyright (c) Microsoft Corporation. Unchanged, needed by the programs above.
+
+
+The installed app keeps Python, COLMAP and FFmpeg in %LOCALAPPDATA%\Programs\AutoTracker\parts.
+Blender and Cinema 4D aren't part of AutoTracker. It uses the ones that are installed on the PC.
