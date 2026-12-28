@@ -31,6 +31,29 @@ FFmpeg 9.0.2                https://github.com/GyanD/codexffmpeg  GNU General Pu
   Source code: https://ffmpeg.org and https://www.gyan.dev/ffmpeg/builds. AutoTracker runs it as a separate program.
 
 
+Fetched only when you make a matte for the first time
+-----------------------------------------------------
+We don't hand these out either. The app asks first, and then gets them from the addresses below, unchanged.
+
+SAM 3                       https://github.com/facebookresearch/sam3      SAM License
+  Copyright (c) Meta Platforms, Inc. The licence is shown before the download, and is in sam3\LICENSE in the mattes folder.
+  It allows commercial work, but not military use, weapons, nuclear applications or espionage.
+  The model comes from a public copy on https://huggingface.co, and is checked to be exactly the one AutoTracker was tested with.
+
+PyTorch 2.11.0              https://pytorch.org                     BSD 3-Clause License
+  It holds NVIDIA's CUDA, cuDNN and other libraries, Copyright (c) NVIDIA Corporation, under NVIDIA's own licence terms
+  (https://docs.nvidia.com/cuda/eula). LICENSE and NOTICE in its dist-info folder list the rest.
+
+Transformers, Tokenizers, Safetensors and huggingface_hub    https://github.com/huggingface    Apache License 2.0
+  Copyright (c) The Hugging Face team.
+
+Small Python libraries      https://pypi.org
+  MIT: anyio, filelock, h11, PyYAML, setuptools, truststore, typer, rich and others. BSD: click, colorama, fsspec, httpcore2,
+  httpx2, idna, Jinja2, MarkupSafe, mpmath, networkx, Pygments, sympy. Apache 2.0: packaging (or BSD), regex (also CNRI).
+  MPL 2.0 and MIT: tqdm. ISC: shellingham. PSF: typing_extensions.
+  Each has its licence in its own dist-info folder. All of them are unchanged.
+
+
 Part of our own download
 ------------------------
 Python 3.13                 https://www.python.org                Python Software Foundation License
@@ -50,5 +73,5 @@ Microsoft Visual C++ runtime (msvcp140*.dll, vcruntime140*.dll, vcomp140.dll and
   Copyright (c) Microsoft Corporation. Unchanged, needed by the programs above.
 
 
-The installed app keeps Python, COLMAP and FFmpeg in %LOCALAPPDATA%\Programs\AutoTracker\parts.
+The installed app keeps Python, COLMAP, FFmpeg and, once fetched, what making mattes needs in %LOCALAPPDATA%\Programs\AutoTracker\parts.
 Blender and Cinema 4D aren't part of AutoTracker. It uses the ones that are installed on the PC.
